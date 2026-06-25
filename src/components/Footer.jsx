@@ -69,7 +69,7 @@ export default function Footer() {
 
         <div className="pt-6 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-3">
           <p className="text-on-surface-variant text-xs">© 2025 A Square Institute. All rights reserved.</p>
-          <p className="text-on-surface-variant text-xs">Designed with ❤️ for academic excellence</p>
+          {/* <p className="text-on-surface-variant text-xs">Designed with ❤️ for academic excellence</p> */}
         </div>
       </div>
 
